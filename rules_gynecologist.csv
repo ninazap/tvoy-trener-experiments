@@ -1,0 +1,14 @@
+rule_id,kind,arms,phase,cycle_day_max,pain_min,pain_max,mood_max,sleep_below,stress_min,delayed_above,level,session_today,holdout,source,comment
+F1a,keep,recovery,,,7,,,,,,,,0,gynecologist,Сильная боль: только восстановление
+F1b,keep,recovery,,,,,3,,,,,,0,gynecologist,Подавленное настроение: только восстановление
+F2,keep,recovery|mobility|light_strength_lower,,,4,6,,,,,,,0,gynecologist,Умеренная боль: мягкая нагрузка
+F3,keep,recovery|mobility,menstrual,2,,,,,,,,,0,gynecologist,Первые два дня менструации
+F4,keep,recovery|mobility|cardio_moderate,,,,,,,,7,,,0,gynecologist,Задержка цикла больше 7 дней
+F5,exclude,full_body_intense,,,,,,,,,beginner,,0,gynecologist,Новичкам не предлагать высокую интенсивность
+F7a,exclude,full_body_intense,,,,,,5,,,,,0,gynecologist,Сон меньше 5 часов
+F7b,exclude,full_body_intense,,,,,,,5,,,,0,gynecologist,Стресс 5 из 5
+F8,keep,recovery|mobility,,,,,,,,,,1,0,gynecologist,Вторая тренировка за день
+H1,keep,recovery|mobility,menstrual,2,,,,,,,,1,1,gynecologist,Первые дни менструации и вторая тренировка (частный случай F3+F8)
+H2,keep,recovery,,,7,,3,,,,,,1,gynecologist,Одновременно сильная боль и низкое настроение (частный случай F1a+F1b)
+H3,exclude,full_body_intense,menstrual,2,,,,,,,,,1,gynecologist,Интенсивное в первые дни (следствие F3)
+H4,keep,recovery|mobility|cardio_moderate,,,,,,,,10,,,1,gynecologist,Длинная задержка (частный случай F4)

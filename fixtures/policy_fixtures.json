@@ -1,0 +1,3676 @@
+{
+  "schema": 1,
+  "artifact_checksum": "sha256:fa2b9854255b7886992ecf2d9a7bcd6b2f817d45af61e2388f040706b4530dd6",
+  "feature_schema_version": 1,
+  "filters_version": 1,
+  "cases": [
+    {
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 15,
+        "cycle_length": 26,
+        "pain": 0,
+        "mood": 6,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 7.6,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.5384615385,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.6,
+        0.5,
+        0.5,
+        0.6333333333,
+        0.0,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.4187886368,
+        "mobility": 0.5450468112,
+        "light_strength_lower": 0.8180113,
+        "cardio_moderate": 0.9142620355,
+        "strength": 1.0083910983,
+        "full_body_intense": 0.9155318623
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 20,
+        "cycle_length": 26,
+        "pain": 5,
+        "mood": 3,
+        "energy": 2,
+        "stress": 5,
+        "sleep": 8.3,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.7307692308,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        0.3,
+        0.25,
+        1.0,
+        0.6916666667,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery"
+      ],
+      "scores": {
+        "recovery": 1.0426955682,
+        "mobility": 1.1753009396,
+        "light_strength_lower": 1.1641814615,
+        "cardio_moderate": 1.0340257881,
+        "strength": 0.6115509436,
+        "full_body_intense": 0.3369403983
+      },
+      "chosen_arm": "recovery"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 25,
+        "cycle_length": 26,
+        "pain": 4,
+        "mood": 5,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 5.8,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.9230769231,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.4,
+        0.5,
+        0.5,
+        0.25,
+        0.4833333333,
+        0.0,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower"
+      ],
+      "scores": {
+        "recovery": 0.7396992948,
+        "mobility": 0.8855121478,
+        "light_strength_lower": 1.0318364551,
+        "cardio_moderate": 1.0713914576,
+        "strength": 0.8523403311,
+        "full_body_intense": 0.6467487791
+      },
+      "chosen_arm": "light_strength_lower"
+    },
+    {
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 4,
+        "cycle_length": 26,
+        "pain": 6,
+        "mood": 4,
+        "energy": 2,
+        "stress": 3,
+        "sleep": 7.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 7,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.1153846154,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6,
+        0.4,
+        0.25,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower"
+      ],
+      "scores": {
+        "recovery": 0.9935186224,
+        "mobility": 1.0889849968,
+        "light_strength_lower": 1.0123389281,
+        "cardio_moderate": 0.954163481,
+        "strength": 0.5289751526,
+        "full_body_intense": 0.2611057639
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 9,
+        "cycle_length": 26,
+        "pain": 1,
+        "mood": 4,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 7.8,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.3076923077,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.1,
+        0.4,
+        0.5,
+        0.25,
+        0.65,
+        0.0,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.5407592132,
+        "mobility": 0.7218763637,
+        "light_strength_lower": 0.9831494258,
+        "cardio_moderate": 1.0509738184,
+        "strength": 0.9659454367,
+        "full_body_intense": 0.7796788037
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 14,
+        "cycle_length": 26,
+        "pain": 2,
+        "mood": 6,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 8.7,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 7,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.2,
+        0.6,
+        0.5,
+        0.5,
+        0.725,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.4815337478,
+        "mobility": 0.5947651959,
+        "light_strength_lower": 0.83807491,
+        "cardio_moderate": 0.9145739434,
+        "strength": 0.9473479794,
+        "full_body_intense": 0.8367493804
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 19,
+        "cycle_length": 26,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 3,
+        "checkin_present": false,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.6923076923,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.2142857143
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.6915593527,
+        "mobility": 0.8467630627,
+        "light_strength_lower": 1.0066776256,
+        "cardio_moderate": 1.0626752784,
+        "strength": 0.8915636335,
+        "full_body_intense": 0.6900822658
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 24,
+        "cycle_length": 26,
+        "pain": 3,
+        "mood": 5,
+        "energy": 1,
+        "stress": 3,
+        "sleep": 9.3,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.8846153846,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.3,
+        0.5,
+        0.0,
+        0.5,
+        0.775,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.9533509979,
+        "mobility": 1.0755125326,
+        "light_strength_lower": 1.1116240063,
+        "cardio_moderate": 1.0058106621,
+        "strength": 0.7125182654,
+        "full_body_intense": 0.4281359051
+      },
+      "chosen_arm": "light_strength_lower"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 20,
+        "cycle_length": 28,
+        "pain": 2,
+        "mood": 4,
+        "energy": 2,
+        "stress": 4,
+        "sleep": 8.3,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.6785714286,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.2,
+        0.4,
+        0.25,
+        0.75,
+        0.6916666667,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.8500815152,
+        "mobility": 0.997351929,
+        "light_strength_lower": 1.078491158,
+        "cardio_moderate": 1.0324860141,
+        "strength": 0.7797052807,
+        "full_body_intense": 0.5339466841
+      },
+      "chosen_arm": "light_strength_lower"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 25,
+        "cycle_length": 28,
+        "pain": 2,
+        "mood": 5,
+        "energy": 1,
+        "stress": 3,
+        "sleep": 6.1,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 4,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.8571428571,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.2,
+        0.5,
+        0.0,
+        0.5,
+        0.5083333333,
+        0.0,
+        0.0,
+        0.2857142857
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.9468040929,
+        "mobility": 1.0774746158,
+        "light_strength_lower": 1.1089679208,
+        "cardio_moderate": 1.0114900922,
+        "strength": 0.7088153878,
+        "full_body_intense": 0.4267350418
+      },
+      "chosen_arm": "light_strength_lower"
+    },
+    {
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 1,
+        "cycle_length": 28,
+        "pain": 4,
+        "mood": 6,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 6.4,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.4,
+        0.6,
+        0.5,
+        0.25,
+        0.5333333333,
+        0.0,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "scores": {
+        "recovery": 0.7092462151,
+        "mobility": 0.8179292736,
+        "light_strength_lower": 0.8776462649,
+        "cardio_moderate": 0.9672419039,
+        "strength": 0.7631336665,
+        "full_body_intense": 0.5702297807
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 6,
+        "cycle_length": 28,
+        "pain": 1,
+        "mood": 6,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 5.1,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.1785714286,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.1,
+        0.6,
+        0.5,
+        0.5,
+        0.425,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.5806414419,
+        "mobility": 0.7477743752,
+        "light_strength_lower": 0.9704181769,
+        "cardio_moderate": 1.0289561633,
+        "strength": 0.9276986517,
+        "full_body_intense": 0.751853919
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 11,
+        "cycle_length": 28,
+        "pain": 1,
+        "mood": 7,
+        "energy": 1,
+        "stress": 2,
+        "sleep": 7.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.3571428571,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.1,
+        0.7,
+        0.0,
+        0.25,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.7575090319,
+        "mobility": 0.8892914486,
+        "light_strength_lower": 1.028229744,
+        "cardio_moderate": 0.9699226657,
+        "strength": 0.8107015191,
+        "full_body_intense": 0.5582978032
+      },
+      "chosen_arm": "light_strength_lower"
+    },
+    {
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 16,
+        "cycle_length": 28,
+        "pain": 1,
+        "mood": 5,
+        "energy": 5,
+        "stress": 2,
+        "sleep": 8.3,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.5357142857,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.1,
+        0.5,
+        1.0,
+        0.25,
+        0.6916666667,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.1727843271,
+        "mobility": 0.3256300425,
+        "light_strength_lower": 0.7357488628,
+        "cardio_moderate": 0.9798290582,
+        "strength": 1.1887053902,
+        "full_body_intense": 1.1718853692
+      },
+      "chosen_arm": "strength"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 21,
+        "cycle_length": 28,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": false,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.7142857143,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.6957899752,
+        "mobility": 0.8498758237,
+        "light_strength_lower": 1.0088962578,
+        "cardio_moderate": 1.060994913,
+        "strength": 0.8904364885,
+        "full_body_intense": 0.6908723786
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 26,
+        "cycle_length": 28,
+        "pain": 2,
+        "mood": 6,
+        "energy": 2,
+        "stress": 3,
+        "sleep": 6.3,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 4,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.8928571429,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.2,
+        0.6,
+        0.25,
+        0.5,
+        0.525,
+        0.0,
+        0.0,
+        0.2857142857
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.7930933285,
+        "mobility": 0.9387587376,
+        "light_strength_lower": 1.0442317369,
+        "cardio_moderate": 1.0377911788,
+        "strength": 0.8266094055,
+        "full_body_intense": 0.592302057
+      },
+      "chosen_arm": "light_strength_lower"
+    },
+    {
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 8,
+        "cycle_length": 25,
+        "pain": 3,
+        "mood": 7,
+        "energy": 1,
+        "stress": 1,
+        "sleep": 6.7,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 6,
+        "checkin_present": true,
+        "level": "advanced",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.28,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3,
+        0.7,
+        0.0,
+        0.0,
+        0.5583333333,
+        0.0,
+        0.0,
+        0.4285714286
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.8581259471,
+        "mobility": 0.9446278709,
+        "light_strength_lower": 0.9313794884,
+        "cardio_moderate": 0.9187813494,
+        "strength": 0.6639899799,
+        "full_body_intense": 0.3973524319
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 13,
+        "cycle_length": 25,
+        "pain": 2,
+        "mood": 5,
+        "energy": 4,
+        "stress": 4,
+        "sleep": 7.1,
+        "delayed": 0,
+        "session_today": true,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "advanced",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.48,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.2,
+        0.5,
+        0.75,
+        0.75,
+        0.5916666667,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "scores": {
+        "recovery": 0.4380195801,
+        "mobility": 0.5597238612,
+        "light_strength_lower": 0.7260951761,
+        "cardio_moderate": 0.8001911174,
+        "strength": 0.7756081688,
+        "full_body_intense": 0.6527118768
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 18,
+        "cycle_length": 25,
+        "pain": 3,
+        "mood": 6,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 7.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "advanced",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.68,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.3,
+        0.6,
+        0.5,
+        0.25,
+        0.625,
+        0.0,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.6471594648,
+        "mobility": 0.7885136397,
+        "light_strength_lower": 0.9733847816,
+        "cardio_moderate": 1.0547061149,
+        "strength": 0.9284184806,
+        "full_body_intense": 0.7335190379
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 23,
+        "cycle_length": 25,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 7,
+        "checkin_present": false,
+        "level": "advanced",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.88,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.6881281683,
+        "mobility": 0.8548607427,
+        "light_strength_lower": 1.0181145741,
+        "cardio_moderate": 1.0777766655,
+        "strength": 0.8987099541,
+        "full_body_intense": 0.6953882459
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 28,
+        "cycle_length": 25,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 3,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": false,
+        "level": "advanced",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.2142857143,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.7048245132,
+        "mobility": 0.8573973144,
+        "light_strength_lower": 1.024932542,
+        "cardio_moderate": 1.0649955863,
+        "strength": 0.8478412237,
+        "full_body_intense": 0.6853755709
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 5,
+        "cycle_length": 25,
+        "pain": 1,
+        "mood": 7,
+        "energy": 4,
+        "stress": 3,
+        "sleep": 7.6,
+        "delayed": 0,
+        "session_today": true,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "advanced",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.16,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.7,
+        0.75,
+        0.5,
+        0.6333333333,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "scores": {
+        "recovery": 0.4488550097,
+        "mobility": 0.5961754514,
+        "light_strength_lower": 0.693375155,
+        "cardio_moderate": 0.8740863042,
+        "strength": 0.8032222701,
+        "full_body_intense": 0.6182709911
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 10,
+        "cycle_length": 25,
+        "pain": 0,
+        "mood": 6,
+        "energy": 4,
+        "stress": 4,
+        "sleep": 7.3,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 4,
+        "checkin_present": true,
+        "level": "advanced",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.36,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6,
+        0.75,
+        0.75,
+        0.6083333333,
+        0.0,
+        0.0,
+        0.2857142857
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.4116374191,
+        "mobility": 0.6214864689,
+        "light_strength_lower": 0.9264043523,
+        "cardio_moderate": 1.0742860694,
+        "strength": 1.0685105343,
+        "full_body_intense": 0.9340294851
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 15,
+        "cycle_length": 25,
+        "pain": 4,
+        "mood": 5,
+        "energy": 2,
+        "stress": 3,
+        "sleep": 7.7,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 9,
+        "checkin_present": true,
+        "level": "advanced",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.56,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.4,
+        0.5,
+        0.25,
+        0.5,
+        0.6416666667,
+        0.0,
+        0.0,
+        0.6428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower"
+      ],
+      "scores": {
+        "recovery": 0.8657128043,
+        "mobility": 0.9910636542,
+        "light_strength_lower": 1.0617901479,
+        "cardio_moderate": 1.0295769462,
+        "strength": 0.746790666,
+        "full_body_intense": 0.4875883193
+      },
+      "chosen_arm": "light_strength_lower"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 15,
+        "cycle_length": 29,
+        "pain": 0,
+        "mood": 8,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 6.8,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.4827586207,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8,
+        0.5,
+        0.25,
+        0.5666666667,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.4370602361,
+        "mobility": 0.6126117709,
+        "light_strength_lower": 0.9092905059,
+        "cardio_moderate": 1.0329297112,
+        "strength": 1.0618647317,
+        "full_body_intense": 0.9060587133
+      },
+      "chosen_arm": "strength"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 20,
+        "cycle_length": 29,
+        "pain": 1,
+        "mood": 5,
+        "energy": 2,
+        "stress": 3,
+        "sleep": 7.9,
+        "delayed": 0,
+        "session_today": true,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.6551724138,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.1,
+        0.5,
+        0.25,
+        0.5,
+        0.6583333333,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "scores": {
+        "recovery": 0.7418550016,
+        "mobility": 0.8790197007,
+        "light_strength_lower": 0.9123365596,
+        "cardio_moderate": 0.8864880247,
+        "strength": 0.6715384029,
+        "full_body_intense": 0.3889519588
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 25,
+        "cycle_length": 29,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": false,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.8275862069,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.6982071725,
+        "mobility": 0.85683373,
+        "light_strength_lower": 1.0166239512,
+        "cardio_moderate": 1.066698262,
+        "strength": 0.8927504397,
+        "full_body_intense": 0.6940873614
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 30,
+        "cycle_length": 29,
+        "pain": 1,
+        "mood": 7,
+        "energy": 2,
+        "stress": 2,
+        "sleep": 6.5,
+        "delayed": 1,
+        "session_today": false,
+        "days_since_session": 4,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.1,
+        0.7,
+        0.25,
+        0.25,
+        0.5416666667,
+        0.0714285714,
+        0.0,
+        0.2857142857
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.6890968211,
+        "mobility": 0.834875874,
+        "light_strength_lower": 0.9969152877,
+        "cardio_moderate": 1.0371835769,
+        "strength": 0.9058584605,
+        "full_body_intense": 0.7005736196
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 5,
+        "cycle_length": 29,
+        "pain": 4,
+        "mood": 4,
+        "energy": 4,
+        "stress": 2,
+        "sleep": 8.6,
+        "delayed": 0,
+        "session_today": true,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.1379310345,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.4,
+        0.4,
+        0.75,
+        0.25,
+        0.7166666667,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "scores": {
+        "recovery": 0.5850778302,
+        "mobility": 0.7157962131,
+        "light_strength_lower": 0.7693388653,
+        "cardio_moderate": 0.8873102186,
+        "strength": 0.6789266322,
+        "full_body_intense": 0.4615721381
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 10,
+        "cycle_length": 29,
+        "pain": 2,
+        "mood": 3,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 5.9,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 3,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.3103448276,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.2,
+        0.3,
+        0.5,
+        0.25,
+        0.4916666667,
+        0.0,
+        0.0,
+        0.2142857143
+      ],
+      "allowed_arms": [
+        "recovery"
+      ],
+      "scores": {
+        "recovery": 0.6292031603,
+        "mobility": 0.8061535409,
+        "light_strength_lower": 1.0261141778,
+        "cardio_moderate": 1.0572687945,
+        "strength": 0.8831450267,
+        "full_body_intense": 0.683363465
+      },
+      "chosen_arm": "recovery"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 15,
+        "cycle_length": 29,
+        "pain": 2,
+        "mood": 5,
+        "energy": 4,
+        "stress": 3,
+        "sleep": 6.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.4827586207,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.2,
+        0.5,
+        0.75,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.5043047152,
+        "mobility": 0.6984731696,
+        "light_strength_lower": 0.9713330268,
+        "cardio_moderate": 1.0792256459,
+        "strength": 0.9847304321,
+        "full_body_intense": 0.8366044992
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 20,
+        "cycle_length": 29,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": false,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.6551724138,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.6945654359,
+        "mobility": 0.8462938179,
+        "light_strength_lower": 1.0049065056,
+        "cardio_moderate": 1.0580595309,
+        "strength": 0.889307412,
+        "full_body_intense": 0.6893285228
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 13,
+        "cycle_length": 32,
+        "pain": 3,
+        "mood": 7,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 7.4,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.375,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.3,
+        0.7,
+        0.5,
+        0.5,
+        0.6166666667,
+        0.0,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.6168774427,
+        "mobility": 0.7731169374,
+        "light_strength_lower": 0.9818664759,
+        "cardio_moderate": 1.02895464,
+        "strength": 0.9007975139,
+        "full_body_intense": 0.7157732112
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 18,
+        "cycle_length": 32,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 4,
+        "checkin_present": false,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.53125,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.2857142857
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.639332644,
+        "mobility": 0.8166588811,
+        "light_strength_lower": 1.0229867835,
+        "cardio_moderate": 1.0527042993,
+        "strength": 0.8832393836,
+        "full_body_intense": 0.6872420276
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 23,
+        "cycle_length": 32,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 4,
+        "checkin_present": false,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.6875,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.2857142857
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.6895849103,
+        "mobility": 0.8455946635,
+        "light_strength_lower": 1.0059956595,
+        "cardio_moderate": 1.0638332377,
+        "strength": 0.8922671241,
+        "full_body_intense": 0.6898833228
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 28,
+        "cycle_length": 32,
+        "pain": 2,
+        "mood": 8,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 8.6,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.84375,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.2,
+        0.8,
+        0.5,
+        0.5,
+        0.7166666667,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.5945837202,
+        "mobility": 0.7457869177,
+        "light_strength_lower": 0.9461120367,
+        "cardio_moderate": 1.0490182859,
+        "strength": 0.987783786,
+        "full_body_intense": 0.8095849353
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 33,
+        "cycle_length": 32,
+        "pain": 3,
+        "mood": 6,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 6.9,
+        "delayed": 1,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.3,
+        0.6,
+        0.5,
+        0.25,
+        0.575,
+        0.0714285714,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.663790018,
+        "mobility": 0.8128756025,
+        "light_strength_lower": 0.9969635887,
+        "cardio_moderate": 1.0669800585,
+        "strength": 0.9099004961,
+        "full_body_intense": 0.7294365562
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 5,
+        "cycle_length": 32,
+        "pain": 5,
+        "mood": 2,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 8.6,
+        "delayed": 0,
+        "session_today": true,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.125,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.2,
+        0.5,
+        0.5,
+        0.7166666667,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery"
+      ],
+      "scores": {
+        "recovery": 0.8415030424,
+        "mobility": 0.9580299093,
+        "light_strength_lower": 0.8874047606,
+        "cardio_moderate": 0.8647455606,
+        "strength": 0.4733557996,
+        "full_body_intense": 0.1933384997
+      },
+      "chosen_arm": "recovery"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 10,
+        "cycle_length": 32,
+        "pain": 3,
+        "mood": 5,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 7.1,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.28125,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.3,
+        0.5,
+        0.5,
+        0.5,
+        0.5916666667,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.6631816696,
+        "mobility": 0.8227881092,
+        "light_strength_lower": 1.0158798264,
+        "cardio_moderate": 1.034860584,
+        "strength": 0.8592398175,
+        "full_body_intense": 0.6647520264
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 15,
+        "cycle_length": 32,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": false,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.4375,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.6432622461,
+        "mobility": 0.814019055,
+        "light_strength_lower": 1.0181518217,
+        "cardio_moderate": 1.044250943,
+        "strength": 0.8798160482,
+        "full_body_intense": 0.6867164128
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 9,
+        "cycle_length": 31,
+        "pain": 3,
+        "mood": 5,
+        "energy": 4,
+        "stress": 4,
+        "sleep": 7.2,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.2580645161,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.3,
+        0.5,
+        0.75,
+        0.75,
+        0.6,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.5714200047,
+        "mobility": 0.7520714401,
+        "light_strength_lower": 0.9861694109,
+        "cardio_moderate": 1.0641254086,
+        "strength": 0.9263950425,
+        "full_body_intense": 0.771386952
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 14,
+        "cycle_length": 31,
+        "pain": 0,
+        "mood": 8,
+        "energy": 4,
+        "stress": 3,
+        "sleep": 7.6,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 4,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.4193548387,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8,
+        0.75,
+        0.5,
+        0.6333333333,
+        0.0,
+        0.0,
+        0.2857142857
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.327195168,
+        "mobility": 0.5266515724,
+        "light_strength_lower": 0.8719663996,
+        "cardio_moderate": 1.0655211801,
+        "strength": 1.1410093109,
+        "full_body_intense": 1.0209525799
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 19,
+        "cycle_length": 31,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 4,
+        "checkin_present": false,
+        "level": "intermediate",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.5806451613,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.2857142857
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.5540409581,
+        "mobility": 0.6665661016,
+        "light_strength_lower": 0.8789158928,
+        "cardio_moderate": 0.9200497744,
+        "strength": 0.8853170942,
+        "full_body_intense": 0.7682394799
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 24,
+        "cycle_length": 31,
+        "pain": 3,
+        "mood": 6,
+        "energy": 3,
+        "stress": 1,
+        "sleep": 5.8,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.7419354839,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.3,
+        0.6,
+        0.5,
+        0.0,
+        0.4833333333,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.6344117201,
+        "mobility": 0.7713333534,
+        "light_strength_lower": 0.9675296171,
+        "cardio_moderate": 1.0572880143,
+        "strength": 0.9377773669,
+        "full_body_intense": 0.7479398831
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 29,
+        "cycle_length": 31,
+        "pain": 2,
+        "mood": 6,
+        "energy": 4,
+        "stress": 2,
+        "sleep": 5.8,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.9032258065,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.2,
+        0.6,
+        0.75,
+        0.25,
+        0.4833333333,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.5015435003,
+        "mobility": 0.6764566348,
+        "light_strength_lower": 0.9351357556,
+        "cardio_moderate": 1.0986440318,
+        "strength": 1.0457463065,
+        "full_body_intense": 0.9014195319
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 2,
+        "cycle_length": 31,
+        "pain": 6,
+        "mood": 5,
+        "energy": 1,
+        "stress": 2,
+        "sleep": 8.3,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.0322580645,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6,
+        0.5,
+        0.0,
+        0.25,
+        0.6916666667,
+        0.0,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "scores": {
+        "recovery": 1.0537492512,
+        "mobility": 1.1157507752,
+        "light_strength_lower": 1.0118698742,
+        "cardio_moderate": 0.9068470746,
+        "strength": 0.4955051778,
+        "full_body_intense": 0.2006000379
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 7,
+        "cycle_length": 31,
+        "pain": 1,
+        "mood": 6,
+        "energy": 3,
+        "stress": 4,
+        "sleep": 7.8,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 4,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.1935483871,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.1,
+        0.6,
+        0.5,
+        0.75,
+        0.65,
+        0.0,
+        0.0,
+        0.2857142857
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.5775634776,
+        "mobility": 0.7548037586,
+        "light_strength_lower": 0.9757658981,
+        "cardio_moderate": 1.032965808,
+        "strength": 0.9357346096,
+        "full_body_intense": 0.7537099529
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 12,
+        "cycle_length": 31,
+        "pain": 0,
+        "mood": 6,
+        "energy": 2,
+        "stress": 2,
+        "sleep": 5.7,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.3548387097,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6,
+        0.25,
+        0.25,
+        0.475,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.621477248,
+        "mobility": 0.7824841317,
+        "light_strength_lower": 0.9913655975,
+        "cardio_moderate": 1.0088143418,
+        "strength": 0.9120668739,
+        "full_body_intense": 0.7028161746
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 19,
+        "cycle_length": 28,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 6,
+        "checkin_present": false,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.6428571429,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.4285714286
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.6849406839,
+        "mobility": 0.8411668653,
+        "light_strength_lower": 1.0022916771,
+        "cardio_moderate": 1.0644351571,
+        "strength": 0.8930560902,
+        "full_body_intense": 0.6886439024
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 24,
+        "cycle_length": 28,
+        "pain": 3,
+        "mood": 5,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 5.6,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.8214285714,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.3,
+        0.5,
+        0.5,
+        0.5,
+        0.4666666667,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.7411034607,
+        "mobility": 0.8932077535,
+        "light_strength_lower": 1.0306211467,
+        "cardio_moderate": 1.0639703518,
+        "strength": 0.8520711542,
+        "full_body_intense": 0.650269081
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 1,
+        "cycle_length": 28,
+        "pain": 4,
+        "mood": 3,
+        "energy": 2,
+        "stress": 2,
+        "sleep": 7.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.4,
+        0.3,
+        0.25,
+        0.25,
+        0.625,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery"
+      ],
+      "scores": {
+        "recovery": 0.8868191529,
+        "mobility": 0.9906102264,
+        "light_strength_lower": 0.9754543246,
+        "cardio_moderate": 0.9529400443,
+        "strength": 0.6257523422,
+        "full_body_intense": 0.3750653534
+      },
+      "chosen_arm": "recovery"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 6,
+        "cycle_length": 28,
+        "pain": 1,
+        "mood": 9,
+        "energy": 3,
+        "stress": 1,
+        "sleep": 5.7,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 3,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.1785714286,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.1,
+        0.9,
+        0.5,
+        0.0,
+        0.475,
+        0.0,
+        0.0,
+        0.2142857143
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.424411693,
+        "mobility": 0.5737797463,
+        "light_strength_lower": 0.8722060742,
+        "cardio_moderate": 1.0170655666,
+        "strength": 1.0574126897,
+        "full_body_intense": 0.9034975916
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 11,
+        "cycle_length": 28,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 8,
+        "checkin_present": false,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.3571428571,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.5714285714
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.6287661209,
+        "mobility": 0.8034090806,
+        "light_strength_lower": 1.010567556,
+        "cardio_moderate": 1.0504462957,
+        "strength": 0.8845952568,
+        "full_body_intense": 0.6856604028
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 16,
+        "cycle_length": 28,
+        "pain": 3,
+        "mood": 3,
+        "energy": 4,
+        "stress": 4,
+        "sleep": 7.5,
+        "delayed": 0,
+        "session_today": true,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.5357142857,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.3,
+        0.3,
+        0.75,
+        0.75,
+        0.625,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery"
+      ],
+      "scores": {
+        "recovery": 0.5178242456,
+        "mobility": 0.6424556842,
+        "light_strength_lower": 0.7802180536,
+        "cardio_moderate": 0.8135766296,
+        "strength": 0.7078767847,
+        "full_body_intense": 0.5679306828
+      },
+      "chosen_arm": "recovery"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 21,
+        "cycle_length": 28,
+        "pain": 2,
+        "mood": 3,
+        "energy": 1,
+        "stress": 3,
+        "sleep": 9.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.7142857143,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.2,
+        0.3,
+        0.0,
+        0.5,
+        0.7916666667,
+        0.0,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery"
+      ],
+      "scores": {
+        "recovery": 0.9413519464,
+        "mobility": 1.0756649159,
+        "light_strength_lower": 1.1219382171,
+        "cardio_moderate": 1.0144306593,
+        "strength": 0.7185103455,
+        "full_body_intense": 0.4279197707
+      },
+      "chosen_arm": "recovery"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 26,
+        "cycle_length": 28,
+        "pain": 2,
+        "mood": 5,
+        "energy": 4,
+        "stress": 3,
+        "sleep": 6.8,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.8928571429,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.2,
+        0.5,
+        0.75,
+        0.5,
+        0.5666666667,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.5507694204,
+        "mobility": 0.7332509249,
+        "light_strength_lower": 0.9679297144,
+        "cardio_moderate": 1.1012613668,
+        "strength": 1.0081649009,
+        "full_body_intense": 0.8562953091
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 11,
+        "cycle_length": 24,
+        "pain": 1,
+        "mood": 6,
+        "energy": 4,
+        "stress": 2,
+        "sleep": 7.2,
+        "delayed": 0,
+        "session_today": true,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.4166666667,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.1,
+        0.6,
+        0.75,
+        0.25,
+        0.6,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "scores": {
+        "recovery": 0.2890414639,
+        "mobility": 0.404748306,
+        "light_strength_lower": 0.6506886937,
+        "cardio_moderate": 0.7972589515,
+        "strength": 0.9014091776,
+        "full_body_intense": 0.7983607343
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 16,
+        "cycle_length": 24,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 3,
+        "checkin_present": false,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.625,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.2142857143
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.6901780517,
+        "mobility": 0.8427006397,
+        "light_strength_lower": 1.0021486917,
+        "cardio_moderate": 1.0593463009,
+        "strength": 0.8903039875,
+        "full_body_intense": 0.6883621865
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 21,
+        "cycle_length": 24,
+        "pain": 3,
+        "mood": 8,
+        "energy": 4,
+        "stress": 4,
+        "sleep": 7.2,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 8,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.8333333333,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.3,
+        0.8,
+        0.75,
+        0.75,
+        0.6,
+        0.0,
+        0.0,
+        0.5714285714
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.5542442572,
+        "mobility": 0.7242887496,
+        "light_strength_lower": 0.9365012785,
+        "cardio_moderate": 1.0857864501,
+        "strength": 0.9981200237,
+        "full_body_intense": 0.8454946465
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 2,
+        "cycle_length": 24,
+        "pain": 4,
+        "mood": 4,
+        "energy": 4,
+        "stress": 2,
+        "sleep": 6.7,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 3,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.0416666667,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.4,
+        0.4,
+        0.75,
+        0.25,
+        0.5583333333,
+        0.0,
+        0.0,
+        0.2142857143
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "scores": {
+        "recovery": 0.6124140488,
+        "mobility": 0.7508180653,
+        "light_strength_lower": 0.8688889557,
+        "cardio_moderate": 1.0146459231,
+        "strength": 0.8315454373,
+        "full_body_intense": 0.6678403494
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 7,
+        "cycle_length": 24,
+        "pain": 2,
+        "mood": 3,
+        "energy": 4,
+        "stress": 2,
+        "sleep": 7.7,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 8,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.25,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.2,
+        0.3,
+        0.75,
+        0.25,
+        0.6416666667,
+        0.0,
+        0.0,
+        0.5714285714
+      ],
+      "allowed_arms": [
+        "recovery"
+      ],
+      "scores": {
+        "recovery": 0.462696661,
+        "mobility": 0.6615446118,
+        "light_strength_lower": 0.9648259339,
+        "cardio_moderate": 1.0926634583,
+        "strength": 1.0102250473,
+        "full_body_intense": 0.849102457
+      },
+      "chosen_arm": "recovery"
+    },
+    {
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 12,
+        "cycle_length": 24,
+        "pain": 1,
+        "mood": 9,
+        "energy": 4,
+        "stress": 2,
+        "sleep": 6.6,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.4583333333,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.1,
+        0.9,
+        0.75,
+        0.25,
+        0.55,
+        0.0,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.2420400785,
+        "mobility": 0.3567180482,
+        "light_strength_lower": 0.709956733,
+        "cardio_moderate": 0.9218239913,
+        "strength": 1.1363829115,
+        "full_body_intense": 1.0970823234
+      },
+      "chosen_arm": "strength"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 17,
+        "cycle_length": 24,
+        "pain": 3,
+        "mood": 8,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 7.4,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.6666666667,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.3,
+        0.8,
+        0.5,
+        0.5,
+        0.6166666667,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.6531686355,
+        "mobility": 0.7868081936,
+        "light_strength_lower": 0.9550070753,
+        "cardio_moderate": 1.0365144681,
+        "strength": 0.9266556574,
+        "full_body_intense": 0.7409174916
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 22,
+        "cycle_length": 24,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 0,
+        "checkin_present": false,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.875,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "strength",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.7011426156,
+        "mobility": 0.860678685,
+        "light_strength_lower": 1.0202611756,
+        "cardio_moderate": 1.0677346834,
+        "strength": 0.893013734,
+        "full_body_intense": 0.6956449879
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 24,
+        "cycle_length": 28,
+        "pain": 8,
+        "mood": 4,
+        "energy": 2,
+        "stress": 4,
+        "sleep": 6.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 3,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.8214285714,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.8,
+        0.4,
+        0.25,
+        0.75,
+        0.5,
+        0.0,
+        0.0,
+        0.2142857143
+      ],
+      "allowed_arms": [
+        "recovery"
+      ],
+      "scores": {
+        "recovery": 1.14326258,
+        "mobility": 1.2455364138,
+        "light_strength_lower": 1.1872442139,
+        "cardio_moderate": 1.0303454249,
+        "strength": 0.514346322,
+        "full_body_intense": 0.2272861656
+      },
+      "chosen_arm": "recovery"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 8,
+        "cycle_length": 28,
+        "pain": 2,
+        "mood": 2,
+        "energy": 4,
+        "stress": 2,
+        "sleep": 8.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "advanced",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.25,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.2,
+        0.2,
+        0.75,
+        0.25,
+        0.6666666667,
+        0.0,
+        0.0,
+        0.0714285714
+      ],
+      "allowed_arms": [
+        "recovery"
+      ],
+      "scores": {
+        "recovery": 0.4918127973,
+        "mobility": 0.68859674,
+        "light_strength_lower": 0.9849267132,
+        "cardio_moderate": 1.0893871487,
+        "strength": 0.9917734492,
+        "full_body_intense": 0.8312675391
+      },
+      "chosen_arm": "recovery"
+    },
+    {
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 3,
+        "cycle_length": 30,
+        "pain": 5,
+        "mood": 6,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 7.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.0666666667,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.6,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower"
+      ],
+      "scores": {
+        "recovery": 0.7874345404,
+        "mobility": 0.8941281267,
+        "light_strength_lower": 0.9126689924,
+        "cardio_moderate": 0.9663907033,
+        "strength": 0.6992993198,
+        "full_body_intense": 0.4961174289
+      },
+      "chosen_arm": "light_strength_lower"
+    },
+    {
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 1,
+        "cycle_length": 26,
+        "pain": 3,
+        "mood": 7,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 7.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 4,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3,
+        0.7,
+        0.5,
+        0.25,
+        0.625,
+        0.0,
+        0.0,
+        0.2857142857
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "scores": {
+        "recovery": 0.6262488145,
+        "mobility": 0.7417474756,
+        "light_strength_lower": 0.837958864,
+        "cardio_moderate": 0.9655846933,
+        "strength": 0.8373631885,
+        "full_body_intense": 0.6551234048
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 37,
+        "cycle_length": 28,
+        "pain": 2,
+        "mood": 6,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 7.0,
+        "delayed": 9,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "intermediate",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.2,
+        0.6,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.6428571429,
+        0.0,
+        0.1428571429
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.6747886082,
+        "mobility": 0.8011920882,
+        "light_strength_lower": 0.9971733453,
+        "cardio_moderate": 1.038702794,
+        "strength": 0.7974886791,
+        "full_body_intense": 0.7142367437
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 15,
+        "cycle_length": 28,
+        "pain": 0,
+        "mood": 9,
+        "energy": 5,
+        "stress": 1,
+        "sleep": 9.0,
+        "delayed": 0,
+        "session_today": true,
+        "days_since_session": 0,
+        "checkin_present": true,
+        "level": "advanced",
+        "equipment": [
+          "dumbbells"
+        ]
+      },
+      "features": [
+        1.0,
+        0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.9,
+        1.0,
+        0.0,
+        0.75,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "scores": {
+        "recovery": -0.0108208083,
+        "mobility": 0.118588006,
+        "light_strength_lower": 0.5090857055,
+        "cardio_moderate": 0.8158398394,
+        "strength": 1.1499764933,
+        "full_body_intense": 1.1152779565
+      },
+      "chosen_arm": "mobility"
+    },
+    {
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 14,
+        "cycle_length": 28,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": null,
+        "checkin_present": false,
+        "level": "intermediate",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.4642857143,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5833333333,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "scores": {
+        "recovery": 0.5336206297,
+        "mobility": 0.651574002,
+        "light_strength_lower": 0.8680774347,
+        "cardio_moderate": 0.928912158,
+        "strength": 0.8919994709,
+        "full_body_intense": 0.766720355
+      },
+      "chosen_arm": "cardio_moderate"
+    },
+    {
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 10,
+        "cycle_length": 28,
+        "pain": 1,
+        "mood": 8,
+        "energy": 4,
+        "stress": 2,
+        "sleep": 8.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 6,
+        "checkin_present": true,
+        "level": "beginner",
+        "equipment": [
+          "none"
+        ]
+      },
+      "features": [
+        1.0,
+        0.3214285714,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.1,
+        0.8,
+        0.75,
+        0.25,
+        0.6666666667,
+        0.0,
+        0.0,
+        0.4285714286
+      ],
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "scores": {
+        "recovery": 0.3191318294,
+        "mobility": 0.5046614129,
+        "light_strength_lower": 0.8591767208,
+        "cardio_moderate": 1.0630004266,
+        "strength": 1.1402205943,
+        "full_body_intense": 1.0157694871
+      },
+      "chosen_arm": "cardio_moderate"
+    }
+  ],
+  "artifact_path": "assets/policy.json"
+}

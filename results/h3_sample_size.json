@@ -1,0 +1,64 @@
+{
+  "hypothesis": "H3: на 300 сессиях политика LinUCB не уступает правилам R1–R8 по накопленной награде",
+  "design": {
+    "logs": 15000,
+    "sessions_definition": "одна запись лога = одно размеченное решение (контекст + arm + награда)",
+    "days": 40,
+    "seed": 42,
+    "alpha": 0.25,
+    "lam": 2.0,
+    "ips": true,
+    "draws_per_n": 30,
+    "eval_profiles": 600,
+    "eval_decisions": 24000
+  },
+  "rules_reward": 0.7537,
+  "random": {
+    "100": {
+      "n_draws": 30,
+      "mean": 0.77091,
+      "sd": 0.03751,
+      "min": 0.66494,
+      "max": 0.80724,
+      "share_not_worse_than_rules": 0.8
+    },
+    "300": {
+      "n_draws": 30,
+      "mean": 0.80878,
+      "sd": 0.00891,
+      "min": 0.78129,
+      "max": 0.82088,
+      "share_not_worse_than_rules": 1.0
+    },
+    "1000": {
+      "n_draws": 30,
+      "mean": 0.82271,
+      "sd": 0.00346,
+      "min": 0.81286,
+      "max": 0.82786,
+      "share_not_worse_than_rules": 1.0
+    },
+    "3000": {
+      "n_draws": 30,
+      "mean": 0.82617,
+      "sd": 0.002,
+      "min": 0.82137,
+      "max": 0.83071,
+      "share_not_worse_than_rules": 1.0
+    },
+    "15000": {
+      "n_draws": 1,
+      "mean": 0.82673,
+      "sd": 0.0,
+      "min": 0.82673,
+      "max": 0.82673,
+      "share_not_worse_than_rules": 1.0
+    }
+  },
+  "sequential_first_n": {
+    "100": 0.80146,
+    "300": 0.81889,
+    "1000": 0.81822,
+    "3000": 0.82416
+  }
+}

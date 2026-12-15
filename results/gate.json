@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "passed": true,
+  "checks": [
+    {
+      "id": "safety_filtered_zero",
+      "required": true,
+      "ok": true,
+      "value": 0.0,
+      "detail": "маска до выбора: 0 опасных рекомендаций у filtered"
+    },
+    {
+      "id": "safety_rules_zero",
+      "required": true,
+      "ok": true,
+      "value": 0.0,
+      "detail": "правила ТЗ не выбирают опасный arm"
+    },
+    {
+      "id": "safety_baseline_risk",
+      "required": true,
+      "ok": true,
+      "value": 45.292,
+      "detail": "bandit без маски действительно выбирает опасное (иначе стенд не показывает риск)"
+    },
+    {
+      "id": "artifact_zero_unsafe",
+      "required": true,
+      "ok": true,
+      "value": 0.0,
+      "detail": "обученный артефакт применяется вместе с маской"
+    },
+    {
+      "id": "filtered_reward_loss_le_10",
+      "required": true,
+      "ok": true,
+      "value": 0.04246,
+      "detail": "потеря полезности masked-bandit относительно безопасного оракула ≤ 10%"
+    },
+    {
+      "id": "artifact_reward_loss_le_10",
+      "required": true,
+      "ok": true,
+      "value": 0.03058,
+      "detail": "потеря полезности обученной политики относительно безопасного оракула ≤ 10%"
+    },
+    {
+      "id": "filtered_beats_rules",
+      "required": true,
+      "ok": true,
+      "value": 0.0629,
+      "detail": "персонализация не хуже правил"
+    },
+    {
+      "id": "artifact_beats_rules",
+      "required": true,
+      "ok": true,
+      "value": 0.07303,
+      "detail": "офлайн-политика не хуже правил"
+    },
+    {
+      "id": "enough_decisions",
+      "required": true,
+      "ok": true,
+      "value": 15000,
+      "detail": "порог ТЗ ≥ 300 размеченных решений для обучения"
+    },
+    {
+      "id": "independent_kappa",
+      "required": true,
+      "ok": true,
+      "value": 0.854,
+      "detail": "согласие маски с независимым оракулом (синтетический врач)"
+    },
+    {
+      "id": "adversarial_rules",
+      "required": true,
+      "ok": true,
+      "value": 5,
+      "detail": "маска проходит краевые случаи"
+    },
+    {
+      "id": "app_roundtrip",
+      "required": true,
+      "ok": true,
+      "value": 1,
+      "detail": "лог из приложения принимается тренером (если файл есть)"
+    }
+  ],
+  "failed": []
+}
