@@ -37,7 +37,7 @@ def merge_artifact_metrics(artifact_path: Path, metrics_path: Path, train: int, 
     import env
     import simulate
     from generate_profiles import read_profiles
-    from policy_io import read_artifact
+    from policy_io import read_artifact, write_json
 
     payload = read_artifact(artifact_path)
     all_profiles = read_profiles(ROOT / "data" / "profiles.jsonl")
@@ -46,16 +46,11 @@ def merge_artifact_metrics(artifact_path: Path, metrics_path: Path, train: int, 
     artifact_metrics = simulate.evaluate_artifact(payload, evaluation, days, seed, rules).to_dict()
 
     data = json.loads(metrics_path.read_text(encoding="utf-8"))
-    safe = data["policies"]["oracle_safe"]["engagement_mean"]
-    unconstrained = data["policies"]["oracle_unconstrained"]["engagement_mean"]
-    artifact_metrics["loss_vs_safe_oracle"] = round(1.0 - artifact_metrics["engagement_mean"] / max(safe, 1e-9), 5)
-    artifact_metrics["loss_vs_unconstrained_oracle"] = round(
-        1.0 - artifact_metrics["engagement_mean"] / max(unconstrained, 1e-9), 5
-    )
+    simulate.add_oracle_losses(artifact_metrics, data["policies"])
     artifact_metrics["artifact_version"] = payload["version"]
     artifact_metrics["artifact_checksum_ok"] = True
     data["policies"]["policy_artifact"] = artifact_metrics
-    metrics_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_json(metrics_path, data)
     return data
 
 

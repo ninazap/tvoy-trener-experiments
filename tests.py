@@ -278,6 +278,22 @@ class AdversarialAuditTest(unittest.TestCase):
         self.assertTrue(by_description["нет чек-ина: маска не должна падать"])
 
 
+class MetricsTest(unittest.TestCase):
+    def test_build_metrics_keeps_inputs_and_adds_oracle_losses(self):
+        import simulate
+
+        metrics = {"rules": {"engagement_mean": 0.8}}
+        oracles = {
+            "oracle_safe": {"engagement_mean": 1.0},
+            "oracle_unconstrained": {"engagement_mean": 0.9},
+        }
+        result = simulate.build_metrics(metrics, oracles, {}, {"seed": 42})
+        self.assertNotIn("loss_vs_safe_oracle", metrics["rules"])
+        self.assertEqual(result["policies"]["rules"]["loss_vs_safe_oracle"], 0.2)
+        self.assertEqual(result["policies"]["rules"]["loss_vs_unconstrained_oracle"], 0.11111)
+        self.assertNotIn("loss_vs_safe_oracle", result["policies"]["oracle_safe"])
+
+
 class IngestTest(unittest.TestCase):
     def test_reward_from_session(self):
         entry = {"chosen_arm": "strength",

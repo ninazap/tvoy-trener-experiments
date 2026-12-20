@@ -229,23 +229,29 @@ def learning_curve(sampled: list[float], window: int = WINDOW) -> list[dict]:
     return rows
 
 
+def add_oracle_losses(item: dict, oracles: dict[str, dict]) -> None:
+    """Дописать строке метрик потери относительно обоих оракулов."""
+    safe_engagement = oracles["oracle_safe"]["engagement_mean"]
+    unconstrained_engagement = oracles["oracle_unconstrained"]["engagement_mean"]
+    item["loss_vs_safe_oracle"] = round(1.0 - item["engagement_mean"] / max(safe_engagement, 1e-9), 5)
+    item["loss_vs_unconstrained_oracle"] = round(
+        1.0 - item["engagement_mean"] / max(unconstrained_engagement, 1e-9), 5
+    )
+
+
 def build_metrics(
     metrics: dict[str, dict],
     oracles: dict[str, dict],
     curve: dict[str, list[dict]],
     config: dict,
 ) -> dict:
-    safe_engagement = oracles["oracle_safe"]["engagement_mean"]
-    unconstrained_engagement = oracles["oracle_unconstrained"]["engagement_mean"]
-    for name, item in metrics.items():
-        item["loss_vs_safe_oracle"] = round(1.0 - item["engagement_mean"] / max(safe_engagement, 1e-9), 5)
-        item["loss_vs_unconstrained_oracle"] = round(
-            1.0 - item["engagement_mean"] / max(unconstrained_engagement, 1e-9), 5
-        )
+    policies = {name: dict(item) for name, item in metrics.items()}
+    for item in policies.values():
+        add_oracle_losses(item, oracles)
     return {
         "schema": 1,
         "config": config,
-        "policies": {**metrics, **oracles},
+        "policies": {**policies, **oracles},
         "learning_curves": curve,
         "note": "Синтетическая среда стенда; не является доказательством качества на реальных пользователях.",
     }
