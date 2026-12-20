@@ -60,7 +60,6 @@ class BanditPolicy:
         self.bandit = bandit
         self.mask_mode = mask_mode
         self.rules = rules
-        self.decisions = 0
 
     def allowed(self, ctx: dict) -> list[str]:
         if self.mask_mode == "safety":
@@ -69,9 +68,7 @@ class BanditPolicy:
 
     def choose(self, ctx: dict) -> str | None:
         x = np.asarray(features(ctx), dtype=float)
-        arm = self.bandit.choose(x, self.allowed(ctx))
-        self.decisions += 1
-        return arm
+        return self.bandit.choose(x, self.allowed(ctx))
 
     def observe(self, ctx: dict, arm: str, reward: float) -> None:
         x = np.asarray(features(ctx), dtype=float)
