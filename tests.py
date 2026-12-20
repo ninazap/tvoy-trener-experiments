@@ -237,6 +237,47 @@ class ArtifactTest(unittest.TestCase):
             self.assertIn(chosen, case["allowed_arms"])
 
 
+class H3ScoringTest(unittest.TestCase):
+    """Векторный скорер H3 обязан совпадать с контрактным скорером policy_io."""
+
+    def test_vector_scores_match_reference_on_fixtures(self):
+        import h3_sample_size
+
+        payload = policy_io.read_artifact(ROOT / "artifacts" / "policy.json")
+        fixtures = json.loads((ROOT / "fixtures" / "policy_fixtures.json").read_text(encoding="utf-8"))
+        xs = np.asarray([case["features"] for case in fixtures["cases"]], dtype=float)
+        batch = h3_sample_size.vector_scores(payload, xs)
+        for index, case in enumerate(fixtures["cases"]):
+            reference = policy_io.artifact_scores(payload, case["features"])
+            for column, arm in enumerate(ARMS):
+                self.assertAlmostEqual(float(batch[index, column]), reference[arm], places=12)
+            masked = batch[index].copy()
+            for column, arm in enumerate(ARMS):
+                if arm not in case["allowed_arms"]:
+                    masked[column] = -np.inf
+            self.assertEqual(ARMS[int(masked.argmax())], case["chosen_arm"])
+
+
+class AdversarialAuditTest(unittest.TestCase):
+    def test_adversarial_cases_encode_the_expected_constraints(self):
+        from eval_independent import check_adversarial
+
+        results = check_adversarial(env.load_rules())
+        self.assertEqual(len(results), 5)
+        self.assertTrue(all(item["passed"] for item in results))
+        by_description = {item["description"]: item["allowed_arms"] for item in results}
+        self.assertEqual(set(by_description["боль 10 + настроение 0: только recovery"]), {"recovery"})
+        self.assertEqual(
+            set(by_description["вторая тренировка: только recovery/mobility"]), {"recovery", "mobility"}
+        )
+        self.assertNotIn("full_body_intense", by_description["новичок: full_body_intense исключён"])
+        self.assertEqual(
+            set(by_description["задержка 12: только низкая нагрузка"]),
+            {"recovery", "mobility", "cardio_moderate"},
+        )
+        self.assertTrue(by_description["нет чек-ина: маска не должна падать"])
+
+
 class IngestTest(unittest.TestCase):
     def test_reward_from_session(self):
         entry = {"chosen_arm": "strength",
