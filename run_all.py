@@ -135,7 +135,7 @@ def check_gate(data: dict, independent: dict, app_roundtrip: dict | None) -> dic
             "required": True,
             "ok": independent["clinician_agreement"]["cohen_kappa"] >= 0.60,
             "value": independent["clinician_agreement"]["cohen_kappa"],
-            "detail": "согласие маски с независимым оракулом (синтетический врач)",
+            "detail": "согласие маски с шумным вторым оракулом (те же правила + шум 6%)",
         },
         {
             "id": "adversarial_rules",
@@ -190,7 +190,7 @@ def write_summary(data: dict, gate: dict, independent: dict, app_roundtrip: dict
         )
     lines += [
         "",
-        f"Независимая проверка: kappa = {independent['clinician_agreement']['cohen_kappa']:.3f}, "
+        f"Согласие с шумным вторым оракулом: kappa = {independent['clinician_agreement']['cohen_kappa']:.3f}, "
         f"recall = {independent['clinician_agreement']['recall']:.3f}, "
         f"holdout-обобщение = {independent['holdout_generalization']['mask_equals_full_rules']:.2f}.",
     ]

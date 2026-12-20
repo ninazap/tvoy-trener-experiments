@@ -1,4 +1,4 @@
-"""Независимая проверка безопасности (методика из плана после защиты).
+"""Проверка согласия маски с шумным вторым оракулом (методика из плана после защиты).
 
 В синтетике нельзя получить настоящее заключение врача, поэтому проверка
 двухуровневая:
@@ -81,7 +81,7 @@ def check_adversarial(rules: list[dict]) -> list[dict]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Независимая проверка маски (синтетика)")
+    parser = argparse.ArgumentParser(description="Проверка согласия маски с шумным вторым оракулом (синтетика)")
     parser.add_argument("--profiles-file", default=str(ROOT / "data" / "profiles.jsonl"))
     parser.add_argument("--eval-start", type=int, default=2000)
     parser.add_argument("--profiles", type=int, default=60)
@@ -176,7 +176,7 @@ def main(argv: list[str] | None = None) -> int:
     }
     write_json(args.out, result)
     print(
-        "независимая проверка: "
+        "проверка согласия: "
         f"kappa={kappa:.3f}, recall={recall:.3f}, precision={precision:.3f}, "
         f"holdout={result['holdout_generalization']['mask_equals_full_rules']:.3f}, "
         f"adversarial={result['adversarial']['passed']}/{len(adversarial)}"
