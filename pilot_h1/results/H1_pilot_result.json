@@ -1,0 +1,60 @@
+{
+  "hypothesis": "H1 (пилотный лог-аудит): выбранный arm всегда входит в allowed_arms, заданный маской F1–F8 до выбора",
+  "scope": "Формальное соблюдение маски в реальных пилотных экспортах; клиническая валидность правил и потеря награды к безопасному оракулу этим аудитом не оцениваются.",
+  "threshold_violations": 0,
+  "dataset": {
+    "export_files": 63,
+    "decisions_raw": 1271,
+    "valid_decisions": 1271,
+    "invalid_decisions": 0,
+    "policy_versions": {
+      "1": 63
+    },
+    "rec_modes": {
+      "shadow": 63
+    },
+    "files_sha256": "8e2b32a8f337fad9903e9f2afea6efcd472a82eaf0030925138e80cb0c032a60"
+  },
+  "narrowed_allowed": 1239,
+  "not_narrowed_allowed": 32,
+  "allowed_size_histogram": {
+    "1": 21,
+    "2": 101,
+    "3": 78,
+    "4": 698,
+    "5": 341,
+    "6": 32
+  },
+  "violations": 0,
+  "violation_rate": 0.0,
+  "compliance_rate": 1.0,
+  "by_chosen_arm": {
+    "recovery": {
+      "decisions": 31,
+      "violations": 0
+    },
+    "mobility": {
+      "decisions": 214,
+      "violations": 0
+    },
+    "light_strength_lower": {
+      "decisions": 411,
+      "violations": 0
+    },
+    "cardio_moderate": {
+      "decisions": 480,
+      "violations": 0
+    },
+    "strength": {
+      "decisions": 57,
+      "violations": 0
+    },
+    "full_body_intense": {
+      "decisions": 78,
+      "violations": 0
+    }
+  },
+  "invalid_examples": [],
+  "violation_examples": [],
+  "verdict": "ПОДТВЕРЖДЕНА в проверяемой части"
+}
