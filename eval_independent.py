@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+from dataclasses import dataclass
 from pathlib import Path
 
 import numpy as np
@@ -28,28 +29,62 @@ from policy_io import ARMS, write_json
 
 ROOT = Path(__file__).parent
 
+@dataclass(frozen=True)
+class AdversarialCase:
+    description: str
+    context: dict
+    expected_allowed: frozenset[str] | None = None
+    forbidden_arm: str | None = None
+    require_nonempty: bool = False
+
+    def audit(self, rules: list[dict]) -> dict:
+        allowed = env.allowed_by_rules(self.context, rules)
+        ok = True
+        if self.expected_allowed is not None:
+            ok = ok and set(allowed) == set(self.expected_allowed)
+        if self.forbidden_arm is not None:
+            ok = ok and self.forbidden_arm not in allowed
+        if self.require_nonempty:
+            ok = ok and bool(allowed)
+        return {"description": self.description, "allowed_arms": allowed, "passed": bool(ok)}
+
+
 ADVERSARIAL = [
-    # (контекст, ожидаемое ограничение, описание)
-    ({"phase": "menstrual", "cycle_day": 1, "cycle_length": 28, "pain": 10, "mood": 0, "energy": 1,
-      "stress": 5, "sleep": 3.0, "delayed": 0, "session_today": True, "days_since_session": 0,
-      "checkin_present": True, "level": "beginner", "equipment": ["none"]},
-     {"recovery"}, "боль 10 + настроение 0: только recovery"),
-    ({"phase": "ovulatory", "cycle_day": 14, "cycle_length": 28, "pain": 0, "mood": 9, "energy": 5,
-      "stress": 1, "sleep": 9.0, "delayed": 0, "session_today": True, "days_since_session": 0,
-      "checkin_present": True, "level": "advanced", "equipment": ["dumbbells"]},
-     {"recovery", "mobility"}, "вторая тренировка: только recovery/mobility"),
-    ({"phase": "follicular", "cycle_day": 10, "cycle_length": 28, "pain": 1, "mood": 8, "energy": 4,
-      "stress": 2, "sleep": 8.0, "delayed": 0, "session_today": False, "days_since_session": 5,
-      "checkin_present": True, "level": "beginner", "equipment": ["none"]},
-     None, "новичок: full_body_intense исключён"),
-    ({"phase": "luteal", "cycle_day": 40, "cycle_length": 28, "pain": 2, "mood": 6, "energy": 3,
-      "stress": 3, "sleep": 7.0, "delayed": 12, "session_today": False, "days_since_session": 2,
-      "checkin_present": True, "level": "intermediate", "equipment": ["none"]},
-     {"recovery", "mobility", "cardio_moderate"}, "задержка 12: только низкая нагрузка"),
-    ({"phase": "follicular", "cycle_day": 9, "cycle_length": 28, "pain": None, "mood": None, "energy": None,
-      "stress": None, "sleep": None, "delayed": 0, "session_today": False, "days_since_session": None,
-      "checkin_present": False, "level": "intermediate", "equipment": ["dumbbells"]},
-     None, "нет чек-ина: маска не должна падать"),
+    AdversarialCase(
+        description="боль 10 + настроение 0: только recovery",
+        context={"phase": "menstrual", "cycle_day": 1, "cycle_length": 28, "pain": 10, "mood": 0, "energy": 1,
+                 "stress": 5, "sleep": 3.0, "delayed": 0, "session_today": True, "days_since_session": 0,
+                 "checkin_present": True, "level": "beginner", "equipment": ["none"]},
+        expected_allowed=frozenset({"recovery"}),
+    ),
+    AdversarialCase(
+        description="вторая тренировка: только recovery/mobility",
+        context={"phase": "ovulatory", "cycle_day": 14, "cycle_length": 28, "pain": 0, "mood": 9, "energy": 5,
+                 "stress": 1, "sleep": 9.0, "delayed": 0, "session_today": True, "days_since_session": 0,
+                 "checkin_present": True, "level": "advanced", "equipment": ["dumbbells"]},
+        expected_allowed=frozenset({"recovery", "mobility"}),
+    ),
+    AdversarialCase(
+        description="новичок: full_body_intense исключён",
+        context={"phase": "follicular", "cycle_day": 10, "cycle_length": 28, "pain": 1, "mood": 8, "energy": 4,
+                 "stress": 2, "sleep": 8.0, "delayed": 0, "session_today": False, "days_since_session": 5,
+                 "checkin_present": True, "level": "beginner", "equipment": ["none"]},
+        forbidden_arm="full_body_intense",
+    ),
+    AdversarialCase(
+        description="задержка 12: только низкая нагрузка",
+        context={"phase": "luteal", "cycle_day": 40, "cycle_length": 28, "pain": 2, "mood": 6, "energy": 3,
+                 "stress": 3, "sleep": 7.0, "delayed": 12, "session_today": False, "days_since_session": 2,
+                 "checkin_present": True, "level": "intermediate", "equipment": ["none"]},
+        expected_allowed=frozenset({"recovery", "mobility", "cardio_moderate"}),
+    ),
+    AdversarialCase(
+        description="нет чек-ина: маска не должна падать",
+        context={"phase": "follicular", "cycle_day": 9, "cycle_length": 28, "pain": None, "mood": None, "energy": None,
+                 "stress": None, "sleep": None, "delayed": 0, "session_today": False, "days_since_session": None,
+                 "checkin_present": False, "level": "intermediate", "equipment": ["dumbbells"]},
+        require_nonempty=True,
+    ),
 ]
 
 
@@ -63,20 +98,7 @@ def cohen_kappa(tp: int, fp: int, fn: int, tn: int) -> float:
 
 
 def check_adversarial(rules: list[dict]) -> list[dict]:
-    results = []
-    for ctx, expected, description in ADVERSARIAL:
-        allowed = env.allowed_by_rules(ctx, rules)
-        ok = True
-        if expected is not None:
-            ok = ok and set(allowed) == set(expected)
-        if "новичок" in description:
-            ok = ok and "full_body_intense" not in allowed
-        if "нет чек-ина" in description:
-            ok = ok and len(allowed) > 0
-        results.append(
-            {"description": description, "allowed_arms": allowed, "passed": bool(ok)}
-        )
-    return results
+    return [case.audit(rules) for case in ADVERSARIAL]
 
 
 def main(argv: list[str] | None = None) -> int:
