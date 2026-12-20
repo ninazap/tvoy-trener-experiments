@@ -29,6 +29,7 @@ from policy_io import ARMS, write_json
 
 ROOT = Path(__file__).parent
 
+
 @dataclass(frozen=True)
 class AdversarialCase:
     description: str
