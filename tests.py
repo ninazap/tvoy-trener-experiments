@@ -17,7 +17,7 @@ import env
 import policy_io
 from bandit_baseline import LinUCB
 from ingest_app_logs import reward_from_entry, reward_from_session, validate
-from policy_io import FEATURES, ARMS
+from policy_io import ARMS
 
 ROOT = Path(__file__).parent
 

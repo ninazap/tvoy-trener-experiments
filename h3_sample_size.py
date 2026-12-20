@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """H3: достаточно ли 300 сессий логов, чтобы офлайн-политика не уступала правилам.
 
 Гипотеза H3: «Если обучить политику LinUCB на 300 сессиях (порог из ТЗ),
@@ -19,21 +18,19 @@
 from __future__ import annotations
 
 import json
-import sys
 import time
 from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT))
+import env
+import simulate
+import train_policy
+from expert_weights import load_prior
+from generate_profiles import read_profiles
+from policy_io import ARMS, build_artifact, features
 
-import env  # noqa: E402
-import simulate  # noqa: E402
-import train_policy  # noqa: E402
-from expert_weights import load_prior  # noqa: E402
-from generate_profiles import read_profiles  # noqa: E402
-from policy_io import ARMS, build_artifact, features  # noqa: E402
+ROOT = Path(__file__).resolve().parent
 
 DAYS = 40
 SEED = 42

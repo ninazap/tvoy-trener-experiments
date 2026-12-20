@@ -18,7 +18,6 @@ from __future__ import annotations
 import argparse
 import gzip
 import json
-import math
 import sys
 import time
 from dataclasses import dataclass, field
@@ -33,7 +32,6 @@ from expert_weights import load_prior
 from generate_profiles import generate_profiles, read_profiles, write_profiles
 from policy_io import (
     ARMS,
-    FEATURES,
     artifact_scores,
     choose_arm,
     features,

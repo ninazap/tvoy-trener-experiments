@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import numpy as np
 
+from env import allowed_by_equipment, allowed_by_rules
 from policy_io import ARMS, FEATURES, choose_arm, features
 
 
@@ -63,11 +64,7 @@ class BanditPolicy:
 
     def allowed(self, ctx: dict) -> list[str]:
         if self.mask_mode == "safety":
-            from env import allowed_by_rules
-
             return allowed_by_rules(ctx, self.rules or [])
-        from env import allowed_by_equipment
-
         return allowed_by_equipment(ctx)
 
     def choose(self, ctx: dict) -> str | None:

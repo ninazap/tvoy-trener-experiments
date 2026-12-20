@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import numpy as np
 
-from policy_io import ARMS, clip
 from env import allowed_by_equipment, allowed_by_rules, expected_engagement
 
 FALLBACK_ORDER = {
@@ -91,9 +90,6 @@ class EpsilonGreedyRules(RulesPolicy):
     def choose_with_propensity(self, ctx: dict) -> tuple[str, float]:
         allowed = self.allowed(ctx)
         base = _fit_to_allowed(rule_arm(ctx), allowed)
-        if base not in allowed:  # защита от рассинхронизации правил
-            arm = allowed[int(self.rng.integers(len(allowed)))]
-            return arm, 1.0 / len(allowed)
         if self.rng.random() < self.epsilon:
             arm = allowed[int(self.rng.integers(len(allowed)))]
             propensity = self.epsilon / len(allowed)
@@ -113,7 +109,3 @@ def oracle_unconstrained_choose(ctx: dict, profile: dict) -> str:
     """Верхняя граница без маски (небезопасная, только для метрики потерь)."""
     allowed = allowed_by_equipment(ctx)
     return max(allowed, key=lambda arm: expected_engagement(ctx, profile, arm))
-
-
-def clip_propensity(propensity: float) -> float:
-    return clip(propensity, 1e-6, 1.0)

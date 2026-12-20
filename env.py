@@ -9,7 +9,6 @@ rules_gynecologist.csv — черновик по ТЗ §7.4; перечень п
 from __future__ import annotations
 
 import csv
-import math
 from pathlib import Path
 
 import numpy as np
