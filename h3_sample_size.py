@@ -43,7 +43,7 @@ NS = [100, 300, 1000, 3000, 15000]
 def build_eval(profiles, rules):
     xs, allowed, ctxs, profs = [], [], [], []
     for profile in profiles:
-        for ctx in simulate._iter_profile(profile, DAYS, SEED):
+        for ctx in simulate.iter_profile_contexts(profile, DAYS, SEED):
             xs.append(features(ctx))
             allowed.append([arm in env.allowed_by_rules(ctx, rules) for arm in ARMS])
             ctxs.append(ctx)

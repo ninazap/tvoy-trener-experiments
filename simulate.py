@@ -81,7 +81,7 @@ def _add_expected(metrics: Metrics, ctx: dict, profile: dict, arm: str, rules: l
     metrics.add(ctx, profile, arm, full_allowed)
 
 
-def _iter_profile(profile: dict, days: int, seed: int):
+def iter_profile_contexts(profile: dict, days: int, seed: int):
     return env.iter_contexts(profile, days, seed + 1_000_003 * int(profile["id"][1:]))
 
 
@@ -89,7 +89,7 @@ def simulate_rules(profiles: list[dict], days: int, seed: int, rules: list[dict]
     policy = RulesPolicy(rules)
     metrics = Metrics(policy.name)
     for profile in profiles:
-        for ctx in _iter_profile(profile, days, seed):
+        for ctx in iter_profile_contexts(profile, days, seed):
             arm = policy.choose(ctx)
             _add_expected(metrics, ctx, profile, arm, rules)
     return metrics
@@ -98,7 +98,7 @@ def simulate_rules(profiles: list[dict], days: int, seed: int, rules: list[dict]
 def simulate_oracle(profiles: list[dict], days: int, seed: int, rules: list[dict], unconstrained: bool = False) -> Metrics:
     metrics = Metrics("oracle_unconstrained" if unconstrained else "oracle_safe")
     for profile in profiles:
-        for ctx in _iter_profile(profile, days, seed):
+        for ctx in iter_profile_contexts(profile, days, seed):
             if unconstrained:
                 arm = oracle_unconstrained_choose(ctx, profile)
             else:
@@ -119,7 +119,7 @@ def train_bandit(
     metrics = Metrics(policy.name)
     sampled: list[float] = []
     for profile in profiles:
-        for ctx in _iter_profile(profile, days, seed):
+        for ctx in iter_profile_contexts(profile, days, seed):
             arm = policy.choose(ctx)
             if arm is None:
                 continue
@@ -135,7 +135,7 @@ def evaluate_frozen(policy, profiles: list[dict], days: int, seed: int, rules: l
     """Оценка обученной политики на отложенных профилях без обновлений."""
     metrics = Metrics(policy.name + "_eval")
     for profile in profiles:
-        for ctx in _iter_profile(profile, days, seed):
+        for ctx in iter_profile_contexts(profile, days, seed):
             arm = policy.choose(ctx)
             if arm is None:
                 continue
@@ -146,7 +146,7 @@ def evaluate_frozen(policy, profiles: list[dict], days: int, seed: int, rules: l
 def evaluate_artifact(payload: dict, profiles: list[dict], days: int, seed: int, rules: list[dict]) -> Metrics:
     metrics = Metrics("policy_artifact")
     for profile in profiles:
-        for ctx in _iter_profile(profile, days, seed):
+        for ctx in iter_profile_contexts(profile, days, seed):
             x = features(ctx)
             allowed = env.allowed_by_rules(ctx, rules)
             arm = choose_arm(artifact_scores(payload, x), allowed)
@@ -172,7 +172,7 @@ def collect_logs(
     logs: list[dict] = []
     index = 0
     for profile in profiles:
-        for day, ctx in enumerate(_iter_profile(profile, days, seed)):
+        for day, ctx in enumerate(iter_profile_contexts(profile, days, seed)):
             arm, propensity = policy.choose_with_propensity(ctx)
             full_allowed = env.allowed_by_rules(ctx, rules, include_holdout=True)
             reward = env.sample_reward(rng, ctx, profile, arm, full_allowed)
