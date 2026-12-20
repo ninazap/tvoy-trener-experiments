@@ -1,0 +1,1263 @@
+{
+  "schema": 1,
+  "exported_at": "2026-12-19T17:09:20Z",
+  "policy_version": 1,
+  "filters_version": 1,
+  "rec_mode": "shadow",
+  "consent_version": 1,
+  "cycle_regularity": "regular",
+  "decisions": [
+    {
+      "id": "pilot63-pl-P52-20261124-01",
+      "date": "2026-11-24",
+      "mode": "shadow",
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 19,
+        "cycle_length": 25,
+        "pain": 1,
+        "mood": 6,
+        "energy": 2,
+        "stress": 2,
+        "sleep": 8.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": null,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "cardio_moderate",
+      "policy_chosen_arm": "cardio_moderate",
+      "scores": {
+        "recovery": 0.6627,
+        "mobility": 0.817421,
+        "light_strength_lower": 0.987367,
+        "cardio_moderate": 1.047619,
+        "strength": 0.929285,
+        "full_body_intense": 0.696387
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 4,
+        "completed_exercises": 4,
+        "total_exercises": 4
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.802778,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.177778,
+          "wellbeing": 0.175
+        },
+        "next_day": {
+          "pain_delta": 2,
+          "mood_delta": -2,
+          "energy_delta": 1,
+          "checkin": true
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261125-01",
+      "date": "2026-11-25",
+      "mode": "shadow",
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 20,
+        "cycle_length": 25,
+        "pain": 3,
+        "mood": 4,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 7.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "cardio_moderate",
+      "policy_chosen_arm": "cardio_moderate",
+      "scores": {
+        "recovery": 0.69089,
+        "mobility": 0.843523,
+        "light_strength_lower": 1.017074,
+        "cardio_moderate": 1.070505,
+        "strength": 0.894812,
+        "full_body_intense": 0.69062
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 6,
+        "completed_exercises": 5,
+        "total_exercises": 5
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.965812,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.177778,
+          "wellbeing": null
+        },
+        "next_day": {
+          "checkin": false
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261127-01",
+      "date": "2026-11-27",
+      "mode": "shadow",
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 22,
+        "cycle_length": 25,
+        "pain": 2,
+        "mood": 5,
+        "energy": 4,
+        "stress": 3,
+        "sleep": 8.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "cardio_moderate",
+      "policy_chosen_arm": "cardio_moderate",
+      "scores": {
+        "recovery": 0.522595,
+        "mobility": 0.706061,
+        "light_strength_lower": 0.955482,
+        "cardio_moderate": 1.101082,
+        "strength": 1.032588,
+        "full_body_intense": 0.879331
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 5,
+        "completed_exercises": 5,
+        "total_exercises": 5
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.86,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.2,
+          "wellbeing": 0.21
+        },
+        "next_day": {
+          "pain_delta": 1,
+          "mood_delta": 1,
+          "energy_delta": -2,
+          "checkin": true
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261128-01",
+      "date": "2026-11-28",
+      "mode": "shadow",
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 23,
+        "cycle_length": 25,
+        "pain": 3,
+        "mood": 6,
+        "energy": 2,
+        "stress": 3,
+        "sleep": 6.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "cardio_moderate",
+      "policy_chosen_arm": "light_strength_lower",
+      "scores": {
+        "recovery": 0.8397,
+        "mobility": 0.973259,
+        "light_strength_lower": 1.058277,
+        "cardio_moderate": 1.030414,
+        "strength": 0.786792,
+        "full_body_intense": 0.548391
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 6,
+        "completed_exercises": 5,
+        "total_exercises": 5
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.965812,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.177778,
+          "wellbeing": null
+        },
+        "next_day": {
+          "checkin": false
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261129-01",
+      "date": "2026-11-29",
+      "mode": "shadow",
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 24,
+        "cycle_length": 25,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": false,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "cardio_moderate",
+      "policy_chosen_arm": "cardio_moderate",
+      "scores": {
+        "recovery": 0.700245,
+        "mobility": 0.862595,
+        "light_strength_lower": 1.023002,
+        "cardio_moderate": 1.071423,
+        "strength": 0.894776,
+        "full_body_intense": 0.696942
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 4,
+        "completed_exercises": 4,
+        "total_exercises": 4
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.802778,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.177778,
+          "wellbeing": 0.175
+        },
+        "next_day": {
+          "pain_delta": null,
+          "mood_delta": null,
+          "energy_delta": null,
+          "checkin": true
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261130-01",
+      "date": "2026-11-30",
+      "mode": "shadow",
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 25,
+        "cycle_length": 25,
+        "pain": 2,
+        "mood": 6,
+        "energy": 1,
+        "stress": 4,
+        "sleep": 6.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "cardio_moderate",
+      "policy_chosen_arm": "light_strength_lower",
+      "scores": {
+        "recovery": 0.970372,
+        "mobility": 1.10178,
+        "light_strength_lower": 1.115319,
+        "cardio_moderate": 1.004084,
+        "strength": 0.698307,
+        "full_body_intense": 0.421855
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 5,
+        "completed_exercises": 4,
+        "total_exercises": 4
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.9125,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.2,
+          "wellbeing": 0.2625
+        },
+        "next_day": {
+          "pain_delta": 1,
+          "mood_delta": 0,
+          "energy_delta": 1,
+          "checkin": true
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261201-01",
+      "date": "2026-12-01",
+      "mode": "shadow",
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 1,
+        "cycle_length": 25,
+        "pain": 3,
+        "mood": 6,
+        "energy": 2,
+        "stress": 3,
+        "sleep": 8.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "chosen_arm": "mobility",
+      "policy_chosen_arm": "mobility",
+      "scores": {
+        "recovery": 0.817618,
+        "mobility": 0.920761,
+        "light_strength_lower": 0.921286,
+        "cardio_moderate": 0.934529,
+        "strength": 0.692863,
+        "full_body_intense": 0.462472
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 3,
+        "completed_exercises": 5,
+        "total_exercises": 5
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.977778,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.177778,
+          "wellbeing": 0.35
+        },
+        "next_day": {
+          "pain_delta": 0,
+          "mood_delta": -1,
+          "energy_delta": -1,
+          "checkin": true
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261202-01",
+      "date": "2026-12-02",
+      "mode": "shadow",
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 2,
+        "cycle_length": 25,
+        "pain": 3,
+        "mood": 5,
+        "energy": 1,
+        "stress": 3,
+        "sleep": 8.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility"
+      ],
+      "chosen_arm": "mobility",
+      "policy_chosen_arm": "mobility",
+      "scores": {
+        "recovery": 0.96232,
+        "mobility": 1.05351,
+        "light_strength_lower": 0.986527,
+        "cardio_moderate": 0.910797,
+        "strength": 0.58359,
+        "full_body_intense": 0.305284
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 3,
+        "completed_exercises": 5,
+        "total_exercises": 5
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.965812,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.177778,
+          "wellbeing": null
+        },
+        "next_day": {
+          "checkin": false
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261203-01",
+      "date": "2026-12-03",
+      "mode": "shadow",
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 3,
+        "cycle_length": 25,
+        "pain": null,
+        "mood": null,
+        "energy": null,
+        "stress": null,
+        "sleep": null,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": false,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "mobility",
+      "policy_chosen_arm": "cardio_moderate",
+      "scores": {
+        "recovery": 0.699106,
+        "mobility": 0.831239,
+        "light_strength_lower": 0.895276,
+        "cardio_moderate": 0.977291,
+        "strength": 0.779836,
+        "full_body_intense": 0.587767
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 4,
+        "completed_exercises": 5,
+        "total_exercises": 5
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.825,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.2,
+          "wellbeing": 0.175
+        },
+        "next_day": {
+          "pain_delta": null,
+          "mood_delta": null,
+          "energy_delta": null,
+          "checkin": true
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261204-01",
+      "date": "2026-12-04",
+      "mode": "shadow",
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 4,
+        "cycle_length": 25,
+        "pain": 3,
+        "mood": 6,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 8.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "mobility",
+      "policy_chosen_arm": "cardio_moderate",
+      "scores": {
+        "recovery": 0.681021,
+        "mobility": 0.806699,
+        "light_strength_lower": 0.878904,
+        "cardio_moderate": 0.97103,
+        "strength": 0.798624,
+        "full_body_intense": 0.608984
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": null,
+      "outcome": {
+        "followed": false,
+        "final": true,
+        "reward": 0.0,
+        "parts": {
+          "not_followed": 1.0
+        },
+        "next_day": null
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261205-01",
+      "date": "2026-12-05",
+      "mode": "shadow",
+      "context": {
+        "phase": "menstrual",
+        "cycle_day": 5,
+        "cycle_length": 25,
+        "pain": 3,
+        "mood": 5,
+        "energy": 1,
+        "stress": 4,
+        "sleep": 8.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "mobility",
+      "policy_chosen_arm": "mobility",
+      "scores": {
+        "recovery": 1.003526,
+        "mobility": 1.103818,
+        "light_strength_lower": 1.012354,
+        "cardio_moderate": 0.91594,
+        "strength": 0.552061,
+        "full_body_intense": 0.2683
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 3,
+        "completed_exercises": 4,
+        "total_exercises": 4
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.965812,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.177778,
+          "wellbeing": null
+        },
+        "next_day": {
+          "checkin": false
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261207-01",
+      "date": "2026-12-07",
+      "mode": "shadow",
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 7,
+        "cycle_length": 25,
+        "pain": 1,
+        "mood": 8,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 8.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "chosen_arm": "light_strength_lower",
+      "policy_chosen_arm": "cardio_moderate",
+      "scores": {
+        "recovery": 0.456763,
+        "mobility": 0.617219,
+        "light_strength_lower": 0.902686,
+        "cardio_moderate": 1.022291,
+        "strength": 1.038012,
+        "full_body_intense": 0.875521
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": null,
+      "outcome": {
+        "followed": false,
+        "final": true,
+        "reward": 0.0,
+        "parts": {
+          "not_followed": 1.0
+        },
+        "next_day": null
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261208-01",
+      "date": "2026-12-08",
+      "mode": "shadow",
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 8,
+        "cycle_length": 25,
+        "pain": 1,
+        "mood": 9,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 8.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 3,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "chosen_arm": "light_strength_lower",
+      "policy_chosen_arm": "cardio_moderate",
+      "scores": {
+        "recovery": 0.428694,
+        "mobility": 0.587486,
+        "light_strength_lower": 0.883595,
+        "cardio_moderate": 1.018991,
+        "strength": 1.063695,
+        "full_body_intense": 0.906064
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 4,
+        "completed_exercises": 6,
+        "total_exercises": 6
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.802778,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.177778,
+          "wellbeing": 0.175
+        },
+        "next_day": {
+          "pain_delta": 2,
+          "mood_delta": -1,
+          "energy_delta": -1,
+          "checkin": true
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261209-01",
+      "date": "2026-12-09",
+      "mode": "shadow",
+      "context": {
+        "phase": "follicular",
+        "cycle_day": 9,
+        "cycle_length": 25,
+        "pain": 3,
+        "mood": 8,
+        "energy": 2,
+        "stress": 3,
+        "sleep": 8.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "chosen_arm": "light_strength_lower",
+      "policy_chosen_arm": "light_strength_lower",
+      "scores": {
+        "recovery": 0.721125,
+        "mobility": 0.85217,
+        "light_strength_lower": 1.004255,
+        "cardio_moderate": 0.987187,
+        "strength": 0.827391,
+        "full_body_intense": 0.607496
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 4,
+        "completed_exercises": 6,
+        "total_exercises": 6
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.965812,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.177778,
+          "wellbeing": null
+        },
+        "next_day": {
+          "checkin": false
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261212-01",
+      "date": "2026-12-12",
+      "mode": "shadow",
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 12,
+        "cycle_length": 25,
+        "pain": 1,
+        "mood": 8,
+        "energy": 5,
+        "stress": 3,
+        "sleep": 8.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 3,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "chosen_arm": "full_body_intense",
+      "policy_chosen_arm": "full_body_intense",
+      "scores": {
+        "recovery": 0.143522,
+        "mobility": 0.286116,
+        "light_strength_lower": 0.689913,
+        "cardio_moderate": 0.95801,
+        "strength": 1.210689,
+        "full_body_intense": 1.203609
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 7,
+        "completed_exercises": 5,
+        "total_exercises": 5
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 1.0,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.2,
+          "wellbeing": null
+        },
+        "next_day": {
+          "checkin": false
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261214-01",
+      "date": "2026-12-14",
+      "mode": "shadow",
+      "context": {
+        "phase": "ovulatory",
+        "cycle_day": 14,
+        "cycle_length": 25,
+        "pain": 1,
+        "mood": 8,
+        "energy": 5,
+        "stress": 1,
+        "sleep": 8.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 2,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate",
+        "full_body_intense"
+      ],
+      "chosen_arm": "full_body_intense",
+      "policy_chosen_arm": "full_body_intense",
+      "scores": {
+        "recovery": 0.071459,
+        "mobility": 0.208097,
+        "light_strength_lower": 0.659971,
+        "cardio_moderate": 0.964118,
+        "strength": 1.271259,
+        "full_body_intense": 1.272148
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 8,
+        "completed_exercises": 5,
+        "total_exercises": 5
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 0.965812,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.177778,
+          "wellbeing": null
+        },
+        "next_day": {
+          "checkin": false
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261217-01",
+      "date": "2026-12-17",
+      "mode": "shadow",
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 17,
+        "cycle_length": 25,
+        "pain": 1,
+        "mood": 6,
+        "energy": 3,
+        "stress": 2,
+        "sleep": 8.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 3,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "cardio_moderate",
+      "policy_chosen_arm": "cardio_moderate",
+      "scores": {
+        "recovery": 0.542847,
+        "mobility": 0.701686,
+        "light_strength_lower": 0.936016,
+        "cardio_moderate": 1.059056,
+        "strength": 1.022694,
+        "full_body_intense": 0.840437
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 5,
+        "completed_exercises": 5,
+        "total_exercises": 5
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 1.0,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.2,
+          "wellbeing": 0.35
+        },
+        "next_day": {
+          "pain_delta": -1,
+          "mood_delta": 1,
+          "energy_delta": 0,
+          "checkin": true
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261218-01",
+      "date": "2026-12-18",
+      "mode": "shadow",
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 18,
+        "cycle_length": 25,
+        "pain": 0,
+        "mood": 7,
+        "energy": 3,
+        "stress": 4,
+        "sleep": 8.0,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "cardio_moderate",
+      "policy_chosen_arm": "cardio_moderate",
+      "scores": {
+        "recovery": 0.57258,
+        "mobility": 0.742611,
+        "light_strength_lower": 0.946146,
+        "cardio_moderate": 1.050806,
+        "strength": 1.005725,
+        "full_body_intense": 0.830683
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 5,
+        "completed_exercises": 4,
+        "total_exercises": 4
+      },
+      "outcome": {
+        "followed": true,
+        "final": true,
+        "reward": 1.0,
+        "parts": {
+          "completion": 0.45,
+          "rpe": 0.2,
+          "wellbeing": 0.35
+        },
+        "next_day": {
+          "pain_delta": 0,
+          "mood_delta": 1,
+          "energy_delta": 0,
+          "checkin": true
+        }
+      }
+    },
+    {
+      "id": "pilot63-pl-P52-20261219-01",
+      "date": "2026-12-19",
+      "mode": "shadow",
+      "context": {
+        "phase": "luteal",
+        "cycle_day": 19,
+        "cycle_length": 25,
+        "pain": 0,
+        "mood": 8,
+        "energy": 3,
+        "stress": 3,
+        "sleep": 7.5,
+        "delayed": 0,
+        "session_today": false,
+        "days_since_session": 1,
+        "checkin_present": true,
+        "level": "advanced",
+        "age_band": "25-34",
+        "goal": "strength",
+        "cycle_regularity": "regular",
+        "equipment": [
+          "none",
+          "mat"
+        ]
+      },
+      "allowed_arms": [
+        "recovery",
+        "mobility",
+        "light_strength_lower",
+        "cardio_moderate"
+      ],
+      "chosen_arm": "cardio_moderate",
+      "policy_chosen_arm": "cardio_moderate",
+      "scores": {
+        "recovery": 0.518991,
+        "mobility": 0.681968,
+        "light_strength_lower": 0.913326,
+        "cardio_moderate": 1.048145,
+        "strength": 1.049976,
+        "full_body_intense": 0.883699
+      },
+      "source": "rules",
+      "policy_version": 1,
+      "filters_version": 1,
+      "propensity": 1.0,
+      "session": {
+        "completed": true,
+        "rpe": 5,
+        "completed_exercises": 5,
+        "total_exercises": 5
+      },
+      "outcome": null
+    }
+  ]
+}

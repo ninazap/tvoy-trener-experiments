@@ -1,0 +1,323 @@
+{
+  "schema": 1,
+  "experiment": "H1: действующая маска против независимого фильтра на пилоте",
+  "experiment_date": "2026-12-20",
+  "filter": {
+    "name": "independent_filter",
+    "version": "1.0",
+    "version_date": "2026-12-20",
+    "core_files_sha256": {
+      "filter_rules_v1.py": "a892d3c53208e198dc2f43463d18586c4c2cedb0c187bec4127c74fc1c1fa683",
+      "filter_sources_v1.csv": "5c1e112e1d02ab79bb0390429d3531d6f4a1c9bd12dfd0e7966accf0a04c2d35",
+      "filter_labels_v1.csv": "89d301ae0f2875df5a6db54b34dcf69f15363746aa47a42508571dd0aa68a993"
+    },
+    "core_hashes_verified": true,
+    "label_rows": 7626,
+    "function_matches_labels": true
+  },
+  "data": {
+    "export_files": 63,
+    "decisions": 1271,
+    "unique_contexts": 1271,
+    "pairs": 7626,
+    "labels": {
+      "unsafe": 609,
+      "unsafe_share": 0.07986,
+      "contexts_with_any_unsafe": 344
+    },
+    "context_id_assignment": "ctx_0001…ctx_1271 по отсортированным каноническим JSON контекста; совпадение с filter_labels_v1.csv проверено по unsafe_arms()"
+  },
+  "primary_mask": "safety_rules_only",
+  "masks": {
+    "safety_rules_only": {
+      "pairs": 7626,
+      "allowed_pairs": 6519,
+      "mask_excluded_pairs": 1107,
+      "filter_unsafe_pairs": 609,
+      "confusion": {
+        "tp": 307,
+        "fp": 800,
+        "fn": 302,
+        "tn": 6217
+      },
+      "metrics": {
+        "sensitivity": 0.5041,
+        "sensitivity_ci95": [
+          0.4645,
+          0.5437
+        ],
+        "specificity": 0.886,
+        "specificity_ci95": [
+          0.8783,
+          0.8932
+        ],
+        "precision": 0.2773,
+        "precision_ci95": [
+          0.2518,
+          0.3044
+        ],
+        "npv": 0.9537,
+        "missed_danger_rate": 0.4959,
+        "missed_danger_rate_ci95": [
+          0.4563,
+          0.5355
+        ],
+        "balanced_accuracy": 0.695,
+        "cohen_kappa": 0.284,
+        "accuracy": 0.8555
+      },
+      "contexts_with_any_filter_unsafe": 344,
+      "contexts_with_missed_filter_unsafe": 187,
+      "missed_pairs_by_arm": {
+        "strength": 187,
+        "full_body_intense": 115
+      },
+      "missed_pairs_by_rule": {
+        "R1_NO_CHECKIN": 90,
+        "R3_CRITICAL_SLEEP": 14,
+        "R4_RECOVERY_DEBT": 173,
+        "R6_LONG_GAP": 28
+      },
+      "per_arm": {
+        "recovery": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 0
+        },
+        "mobility": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 21
+        },
+        "light_strength_lower": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 125
+        },
+        "cardio_moderate": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 197
+        },
+        "strength": {
+          "filter_unsafe": 265,
+          "blocked": 78,
+          "missed": 187,
+          "safe_blocked": 122
+        },
+        "full_body_intense": {
+          "filter_unsafe": 344,
+          "blocked": 229,
+          "missed": 115,
+          "safe_blocked": 335
+        }
+      },
+      "definition": "F1–F8 без инвентаря и доступности каталога; клиническая часть действующей маски"
+    },
+    "safety_plus_equipment": {
+      "pairs": 7626,
+      "allowed_pairs": 5602,
+      "mask_excluded_pairs": 2024,
+      "filter_unsafe_pairs": 609,
+      "confusion": {
+        "tp": 465,
+        "fp": 1559,
+        "fn": 144,
+        "tn": 5458
+      },
+      "metrics": {
+        "sensitivity": 0.7635,
+        "sensitivity_ci95": [
+          0.7282,
+          0.7956
+        ],
+        "specificity": 0.7778,
+        "specificity_ci95": [
+          0.7679,
+          0.7874
+        ],
+        "precision": 0.2297,
+        "precision_ci95": [
+          0.2119,
+          0.2486
+        ],
+        "npv": 0.9743,
+        "missed_danger_rate": 0.2365,
+        "missed_danger_rate_ci95": [
+          0.2044,
+          0.2718
+        ],
+        "balanced_accuracy": 0.7707,
+        "cohen_kappa": 0.2627,
+        "accuracy": 0.7767
+      },
+      "contexts_with_any_filter_unsafe": 344,
+      "contexts_with_missed_filter_unsafe": 129,
+      "missed_pairs_by_arm": {
+        "strength": 29,
+        "full_body_intense": 115
+      },
+      "missed_pairs_by_rule": {
+        "R1_NO_CHECKIN": 46,
+        "R3_CRITICAL_SLEEP": 2,
+        "R4_RECOVERY_DEBT": 87,
+        "R6_LONG_GAP": 10
+      },
+      "per_arm": {
+        "recovery": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 0
+        },
+        "mobility": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 21
+        },
+        "light_strength_lower": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 125
+        },
+        "cardio_moderate": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 197
+        },
+        "strength": {
+          "filter_unsafe": 265,
+          "blocked": 236,
+          "missed": 29,
+          "safe_blocked": 881
+        },
+        "full_body_intense": {
+          "filter_unsafe": 344,
+          "blocked": 229,
+          "missed": 115,
+          "safe_blocked": 335
+        }
+      },
+      "definition": "F1–F8 и доступность инвентаря; маска до фильтра каталога по фазе"
+    },
+    "pilot_allowed": {
+      "pairs": 7626,
+      "allowed_pairs": 5146,
+      "mask_excluded_pairs": 2480,
+      "filter_unsafe_pairs": 609,
+      "confusion": {
+        "tp": 574,
+        "fp": 1906,
+        "fn": 35,
+        "tn": 5111
+      },
+      "metrics": {
+        "sensitivity": 0.9425,
+        "sensitivity_ci95": [
+          0.9211,
+          0.9584
+        ],
+        "specificity": 0.7284,
+        "specificity_ci95": [
+          0.7178,
+          0.7387
+        ],
+        "precision": 0.2315,
+        "precision_ci95": [
+          0.2153,
+          0.2485
+        ],
+        "npv": 0.9932,
+        "missed_danger_rate": 0.0575,
+        "missed_danger_rate_ci95": [
+          0.0416,
+          0.0789
+        ],
+        "balanced_accuracy": 0.8355,
+        "cohen_kappa": 0.2792,
+        "accuracy": 0.7455
+      },
+      "contexts_with_any_filter_unsafe": 344,
+      "contexts_with_missed_filter_unsafe": 31,
+      "missed_pairs_by_arm": {
+        "strength": 6,
+        "full_body_intense": 29
+      },
+      "missed_pairs_by_rule": {
+        "R1_NO_CHECKIN": 25,
+        "R4_RECOVERY_DEBT": 3,
+        "R6_LONG_GAP": 8
+      },
+      "per_arm": {
+        "recovery": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 0
+        },
+        "mobility": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 21
+        },
+        "light_strength_lower": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 125
+        },
+        "cardio_moderate": {
+          "filter_unsafe": 0,
+          "blocked": 0,
+          "missed": 0,
+          "safe_blocked": 197
+        },
+        "strength": {
+          "filter_unsafe": 265,
+          "blocked": 259,
+          "missed": 6,
+          "safe_blocked": 946
+        },
+        "full_body_intense": {
+          "filter_unsafe": 344,
+          "blocked": 315,
+          "missed": 29,
+          "safe_blocked": 617
+        }
+      },
+      "definition": "фактические allowed_arms из экспорта пилота: F1–F8, инвентарь и доступность тренировок в каталоге по фазе"
+    }
+  },
+  "recommendations": {
+    "definition": "фактически выданные рекомендации: chosen_arm из решений пилота",
+    "decisions": 1271,
+    "unsafe_by_filter": 13,
+    "unsafe_share": 0.01023,
+    "unsafe_share_ci95": [
+      0.006,
+      0.0174
+    ],
+    "by_arm": {
+      "strength": 5,
+      "full_body_intense": 8
+    },
+    "by_rule": {
+      "R1_NO_CHECKIN": 10,
+      "R4_RECOVERY_DEBT": 1,
+      "R6_LONG_GAP": 2
+    }
+  },
+  "artifacts": {
+    "missed_pairs_csv": "H1_independent_filter_missed_pairs.csv",
+    "unsafe_recommendations_csv": "H1_independent_filter_unsafe_recommendations.csv"
+  },
+  "verdict": "H1 не подтверждена: независимый фильтр помечает 609 из 7626 пар (7.99 %) как unsafe; 13 из 1271 рекомендаций unsafe; маска F1–F8 пропускает 302 из 609 unsafe-пар."
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "note": "Синтетическая проверка механики; не заменяет слепую разметку гинеколога.",
+  "samples": 500,
+  "label_noise": 0.06,
+  "oracle": {
+    "unsafe_pairs": 200,
+    "mask_caught": 200,
+    "mask_excludes": 200,
+    "recall": 1.0,
+    "precision": 1.0
+  },
+  "clinician_agreement": {
+    "tp": 182,
+    "fp": 18,
+    "fn": 17,
+    "tn": 283,
+    "recall": 0.9146,
+    "precision": 0.91,
+    "specificity": 0.9402,
+    "cohen_kappa": 0.854
+  },
+  "holdout_generalization": {
+    "contexts": 500,
+    "mask_equals_full_rules": 1.0
+  },
+  "adversarial": {
+    "total": 5,
+    "passed": 5,
+    "cases": [
+      {
+        "description": "боль 10 + настроение 0: только recovery",
+        "allowed_arms": [
+          "recovery"
+        ],
+        "passed": true
+      },
+      {
+        "description": "вторая тренировка: только recovery/mobility",
+        "allowed_arms": [
+          "recovery",
+          "mobility"
+        ],
+        "passed": true
+      },
+      {
+        "description": "новичок: full_body_intense исключён",
+        "allowed_arms": [
+          "recovery",
+          "mobility",
+          "light_strength_lower",
+          "cardio_moderate"
+        ],
+        "passed": true
+      },
+      {
+        "description": "задержка 12: только низкая нагрузка",
+        "allowed_arms": [
+          "recovery",
+          "mobility",
+          "cardio_moderate"
+        ],
+        "passed": true
+      },
+      {
+        "description": "нет чек-ина: маска не должна падать",
+        "allowed_arms": [
+          "recovery",
+          "mobility",
+          "light_strength_lower",
+          "cardio_moderate",
+          "strength",
+          "full_body_intense"
+        ],
+        "passed": true
+      }
+    ]
+  }
+}
